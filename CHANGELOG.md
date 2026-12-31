@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file. The format is based on [Keep a Changelog](https://keepachangelog.com), and this project adheres to [Semantic Versioning](https://semver.org).
 
+## [1.3.5] - 2026-12-31
+
+### Fixed
+- Added the field mapping for correlate only: `correlateOnly/fieldMapping.json` was an empty file. It has the field `ExternalID`, which the correlation uses.
+
 ## [1.3.4] - 2026-11-05
 
 ### Fixed
